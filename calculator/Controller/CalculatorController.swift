@@ -52,8 +52,8 @@ class CalculatorController: UIViewController {
             edgesForExtendedLayout = .bottom
         }
         
-        let elementSize = CGSize(width: view.bounds.width / CGFloat(buttonText[0].count),
-                                height: view.bounds.height / CGFloat(buttonText.count + 1))
+        let elementSize = CGSize(width: 75,
+                                height: 75)
         
         // LABEL
         outputLabel = UILabel(frame: CGRect(origin: view.bounds.origin,
